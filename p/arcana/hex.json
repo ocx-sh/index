@@ -1,0 +1,15 @@
+{
+  "name": "ocx.sh/arcana/hex",
+  "repository": "oci://ghcr.io/michael-herwig/arcana/hex-cli",
+  "owners": [
+    {
+      "login": "michael-herwig",
+      "id": 3511590
+    }
+  ],
+  "status": "active",
+  "deprecated_message": null,
+  "created": "2026-12-08",
+  "desc": null,
+  "tags": {}
+}
