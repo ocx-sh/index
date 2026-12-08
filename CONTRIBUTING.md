@@ -35,7 +35,7 @@ green, only when **all** of the following hold:
 - the PR author's `github_id` is in the committed root's `owners[]`, on
   every package root the PR touches;
 - no human-review-required key is touched: `repository`, `owners`,
-  `status`, `deprecated_message`, `superseded_by`, or an existing tag row's
+  `status`, `deprecated_message`, `superseded_by`, `publishers`, or an existing tag row's
   `yanked` field (G-05), or an `ephemeral` marker change. Removing an
   `ephemeral: true` row is machine lane only after the bot confirms
   `MANIFEST_UNKNOWN` from the canonical registry.

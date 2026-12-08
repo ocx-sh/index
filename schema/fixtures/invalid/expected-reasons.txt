@@ -66,3 +66,10 @@ root-invalid-variants-duplicate-name.json|$.variants: ['slim', 'slim'] has non-u
 # Ephemeral tag marker: `const: true`, so false and a string both fail.
 root-invalid-ephemeral-false.json|$.tags['3.13.1'].ephemeral: True was expected
 root-invalid-ephemeral-string.json|$.tags['3.13.1'].ephemeral: True was expected
+root-invalid-publishers-empty.json|[] should be non-empty
+root-invalid-publishers-unknown-kind.json|is not valid under any of the given schemas
+root-invalid-publishers-unknown-field.json|'extra' was unexpected
+root-invalid-publishers-no-matcher.json|is not valid under any of the given schemas
+root-invalid-publishers-identity-and-regexp.json|should not be valid under {'required': ['identity', 'identity_regexp']}
+root-invalid-publishers-unknown-claim.json|'build_signer' does not match
+root-invalid-publishers-key-file.json|'oidc_issuer' is a required property
