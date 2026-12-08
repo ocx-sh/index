@@ -19,12 +19,12 @@
       "registry",
       "sync"
     ],
-    "readme": "sha256:qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
-    "logo": "sha256:wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"
+    "readme": "sha256:650a92c2714d51cfb1d41bc0f1dad38e69d083c276c8033bd5a78228b336bd45",
+    "logo": "sha256:e9100b5f4d5609a0c2505d9bed369be657016dae74f9b228641c50e7b14c2044"
   },
   "tags": {
     "0.7.0": {
-      "content": "sha256:nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+      "content": "sha256:a4303fb15c89b3349506d66f0dbdc86925833f2050df8207f83e9e6a98e16f17",
       "observed": "2026-07-17T00:00:00Z"
     }
   }

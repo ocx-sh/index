@@ -18,11 +18,11 @@
       "git",
       "cli"
     ],
-    "logo": "sha256:pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    "logo": "sha256:17ef5b28fb73e192da529273b1f6f0c3bcba2277d0db23a4c313806ba5dea942"
   },
   "tags": {
     "1.42.0": {
-      "content": "sha256:gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      "content": "sha256:bdf07b1de04ff3499376deafcfc7d4c553a8e28d053e4867038f4658d59314f0",
       "observed": "2026-07-17T00:00:00Z"
     }
   }

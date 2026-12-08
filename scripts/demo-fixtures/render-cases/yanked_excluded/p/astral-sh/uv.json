@@ -13,11 +13,11 @@
   "desc": null,
   "tags": {
     "1.0.0": {
-      "content": "sha256:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "content": "sha256:0d9c362afa11d80b8af2341368ac3de3d2579e52ba545532acf6fe82e59cc151",
       "observed": "2026-07-17T00:00:00Z"
     },
     "0.9.0": {
-      "content": "sha256:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "content": "sha256:791a9a2005702b8dd465129cc7178254efebd460a4f95a78febc42f3b079d9eb",
       "observed": "2026-07-01T00:00:00Z",
       "yanked": {
         "reason": "broken build",

@@ -18,17 +18,17 @@
       "build",
       "cmake"
     ],
-    "readme": "sha256:rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
-    "logo": "sha256:llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+    "readme": "sha256:9e29d647d354d489f14db020803eafb0a565144227de8fbbc1f33fe8a50ee4f7",
+    "logo": "sha256:ceb69ee84aaba2e69405d3485990be5a66189812e10570ea2e63258aa43bfc46"
   },
   "source": "https://github.com/ocx-contrib/mirror-cmake",
   "tags": {
     "1.0.0": {
-      "content": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "content": "sha256:0d9c362afa11d80b8af2341368ac3de3d2579e52ba545532acf6fe82e59cc151",
       "observed": "2026-07-17T00:00:00Z"
     },
     "0.9.0": {
-      "content": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+      "content": "sha256:9c3d14a0e6e992f2e61b350fc8560340bef86bcdd97271a35f246968b9f92195",
       "observed": "2026-07-16T00:00:00Z"
     }
   }
