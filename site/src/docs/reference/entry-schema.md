@@ -44,6 +44,7 @@ sync protocol built on top of this shape.
 | `status` | enum | yes | human (PR) | `active` \| `deprecated` \| `yanked` |
 | `deprecated_message` | string \| null | yes | human (PR) | |
 | `superseded_by` | string \| null | no | human (PR) | bare `<namespace>/<package>` naming a successor package, ≤140 chars; omitted or `null` when unset; self-reference invalid, no coupling to `status` |
+| `publishers` | array of [Publisher](#publishers) | no | human (PR) | signer pins the `ocx` client verifies the package's signatures against; ≥1 item, omitted when none; any change goes to human review |
 | `created` | string, `YYYY-MM-DD` | yes | human (PR), set once | date first claimed |
 | `upstream` | [Upstream](#upstream) object | no | human (PR) | mandatory by governance for third-party vendor namespaces; omitted for OCX first-party entries |
 | `source` | string, `https://…` | no | bot-regenerated | repository whose CI produced the published builds, from the `org.opencontainers.image.source` annotation on the latest version's manifest; omitted (or `null`) when that annotation is absent. Not `upstream.repository_url` — see below |
@@ -120,6 +121,19 @@ the mirroring repository that produced the OCI artifacts.
 | `readme` | `sha256:<hex>` | no | CAS pointer, `o/sha256/<hex>.md` |
 | `logo` | `sha256:<hex>` | no | CAS pointer, `o/sha256/<hex>.svg` or `.png` |
 
+### Publishers
+
+One entry per accepted signer, read by the `ocx` client (`ocx_trust/src/publishers.rs`). Strict: unlike the client, which drops entries it does not recognise, this index rejects unknown kinds, fields and claim names.
+
+| Field | Type | Required | Notes |
+|---|---|---|---|
+| `kind` | `keyless` \| `key` | yes | |
+| `oidc_issuer` | string | `keyless` | |
+| `identity` / `identity_regexp` | string | `keyless`, one at most | exact identity, or a regular expression the client compiles |
+| `claims` | object of string | `keyless` | Fulcio extension values, byte-exact; key is an extension name (`build_signer_uri`, `source_repository_identifier`, ...) or an OID under `1.3.6.1.4.1.57264.1`. A `keyless` entry needs `identity`, `identity_regexp` or `claims` |
+| `sigstore` | string | no | Sigstore instance; public Sigstore when absent |
+| `key_pem` | string | `key` | public key, PEM |
+
 ### TagEntry
 
 | Field | Type | Required | Notes |
@@ -184,7 +198,7 @@ Two disjoint sets, never cross-contaminated (see
 [Governance Contracts](./governance-contracts) G-09):
 
 - **Human-governed** (only changed by a merged PR): `name`, `repository`,
-  `owners`, `status`, `deprecated_message`, `superseded_by`, `created`,
+  `owners`, `status`, `deprecated_message`, `superseded_by`, `publishers`, `created`,
   `upstream`, and `tags[*].yanked`.
 - **Bot-regenerated** (rewritten from registry truth on every
   announce/reconcile): `desc`, `source`, and the rest of every `tags[*]`
