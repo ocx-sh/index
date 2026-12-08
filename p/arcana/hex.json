@@ -11,5 +11,15 @@
   "deprecated_message": null,
   "created": "2026-12-08",
   "desc": null,
+  "publishers": [
+    {
+      "kind": "keyless",
+      "oidc_issuer": "https://token.actions.githubusercontent.com",
+      "claims": {
+        "build_signer_uri": "https://github.com/michael-herwig/arcana/.github/workflows/release-ocx.yml@refs/heads/main",
+        "source_repository_identifier": "1305631371"
+      }
+    }
+  ],
   "tags": {}
 }
