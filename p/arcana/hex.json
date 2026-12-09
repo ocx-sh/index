@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-12-08",
   "desc": {
-    "digest": "sha256:de4dd0f24eba1b3a1ca8165d2eec3bb07887ff1e5d55c16c620242b420f287e2",
+    "digest": "sha256:3919907ae691f2ec87be6e03da1111f6477ca95c48b025631267674346a74a06",
     "title": "hex",
     "description": "hex: the arcana swarm CLI and gate daemon",
     "keywords": [
@@ -21,7 +21,7 @@
       "agents",
       "gate"
     ],
-    "readme": "sha256:a43ef43f4fcd8722822465b9aea53ec21a6126998864daf0bdafe310b1f31280",
+    "readme": "sha256:146a84736ca715293274ee294f30ba8d7527e3569f2e49cd7bb3501c35fd79ca",
     "logo": "sha256:1ec56aebbb94dc622a043ccfa085104925104b6f270ee19969efe15a7f04e218"
   },
   "publishers": [
@@ -40,16 +40,24 @@
       "observed": "2026-12-08T17:06:53Z"
     },
     "0.7": {
-      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
-      "observed": "2026-12-08T17:06:53Z"
+      "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
+      "observed": "2026-12-09T09:12:11Z"
     },
     "0": {
-      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
-      "observed": "2026-12-08T17:06:53Z"
+      "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
+      "observed": "2026-12-09T09:12:11Z"
     },
     "latest": {
-      "content": "sha256:7180cf22b63f886f24ba5b2f483edc93f41f42181127275bd07e616315a10dbf",
-      "observed": "2026-12-08T17:06:53Z"
+      "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
+      "observed": "2026-12-09T09:12:11Z"
+    },
+    "0.7.1_20261209090906": {
+      "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
+      "observed": "2026-12-09T09:12:11Z"
+    },
+    "0.7.1": {
+      "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
+      "observed": "2026-12-09T09:12:11Z"
     }
   }
 }
