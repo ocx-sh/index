@@ -1,0 +1,20 @@
+{
+  "name": "ocx.sh/ccache/ccache-storage-http",
+  "repository": "oci://ghcr.io/ocx-contrib/ccache/ccache-storage-http",
+  "owners": [
+    {
+      "login": "ocx-bot",
+      "id": 309019509
+    }
+  ],
+  "status": "active",
+  "deprecated_message": null,
+  "created": "2026-12-09",
+  "desc": null,
+  "upstream": {
+    "org": "ccache",
+    "repository_url": "https://github.com/ccache/ccache-storage-http-go",
+    "disclaimer": "Unaffiliated mirror. ccache-storage-http-go is a project of the ccache authors; this OCX package republishes upstream release binaries and is not endorsed by them."
+  },
+  "tags": {}
+}
