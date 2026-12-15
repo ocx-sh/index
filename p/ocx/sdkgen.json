@@ -11,5 +11,16 @@
   "deprecated_message": null,
   "created": "2026-12-15",
   "desc": null,
-  "tags": {}
+  "tags": {
+    "0.7.0-canary_20261215193821": {
+      "content": "sha256:30f1c9bf4f6a84d5bc7b964304636d1f29ee79c7493f9480dde34dc9702d17ae",
+      "observed": "2026-12-15T20:03:23Z",
+      "ephemeral": true
+    },
+    "0.7.0-canary": {
+      "content": "sha256:30f1c9bf4f6a84d5bc7b964304636d1f29ee79c7493f9480dde34dc9702d17ae",
+      "observed": "2026-12-15T20:03:23Z",
+      "ephemeral": true
+    }
+  }
 }
