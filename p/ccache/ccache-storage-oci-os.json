@@ -60,6 +60,10 @@
     "0.1.2": {
       "content": "sha256:a2b4e1b4b548f349eb09aa913034edfbce498a32fe9cc087e72b22b6ded354e9",
       "observed": "2026-12-09T22:02:05Z"
+    },
+    "0.1.3_20261215": {
+      "content": "sha256:3f12c8b9abf29fcb577049a833d1b2fa91e37c429ea2b9eaaeaa21976630ca35",
+      "observed": "2026-12-15T11:08:10Z"
     }
   }
 }
