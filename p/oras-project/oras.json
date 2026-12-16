@@ -103,6 +103,10 @@
     "1.4": {
       "content": "sha256:720d76cfdebbef5b76e7a340cc58f409199444e8de30deed5726b72c55a151e8",
       "observed": "2026-11-17T23:59:58Z"
+    },
+    "1.5.0_20261216": {
+      "content": "sha256:25ec4cc2b939cc3368f79ac0f73a539739fb96313505d899ab0b98e7845558e4",
+      "observed": "2026-12-16T16:35:27Z"
     }
   }
 }
