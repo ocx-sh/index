@@ -177,6 +177,10 @@
     "0.122.1": {
       "content": "sha256:02dc9f32e699be77dd9fef73403e0663285e320f33d3af11ef17c4bd4357134c",
       "observed": "2026-11-18T22:45:22Z"
+    },
+    "0.124.0_20261217": {
+      "content": "sha256:d48680c4e8cefefe6b1ec81cab5c06ab19596c04dfed52fe31b56fc5409b78a6",
+      "observed": "2026-12-17T20:17:03Z"
     }
   }
 }
