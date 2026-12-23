@@ -224,6 +224,10 @@
     "2.6.11": {
       "content": "sha256:3032b9d629cd976879dad7d5641e6dc2715998c5fc50d2a75e1e4d3209a8338f",
       "observed": "2026-12-13T05:25:32Z"
+    },
+    "2.6.12_20261223": {
+      "content": "sha256:1eb3e02e604b170b5bf49c6e320cdfca191fed62c5696f4fb0c91a3eef42977e",
+      "observed": "2026-12-23T08:08:39Z"
     }
   }
 }
