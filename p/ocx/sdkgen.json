@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-12-15",
   "desc": {
-    "digest": "sha256:513c0f8929ab10c1220ae9cd696b059a5a0a56abb9fa7b37bbfdd3d82979deb2",
+    "digest": "sha256:13a684220c60257e6a59c3a2799ee6eddc737d974ef112425cb781dbc84235f2",
     "title": "OCX SDK Generator",
     "description": "Generate the Rust, Python or Java SDK for the ocx command line from its published JSON contract",
     "keywords": [
@@ -23,13 +23,13 @@
       "java",
       "ocx"
     ],
-    "readme": "sha256:ff1b64f07e9100f09bfa4b596799f4cc0ced381d01c7a0a6c7c0ee4b3d488547",
+    "readme": "sha256:e19fac291e7575208f7b7c0c805bad1e9554ce27045fdb66789cf6468bc33c11",
     "logo": "sha256:5d8afbaf6ef2cafd09dad44e199cd56b3b9653f7056705f08c43b69a20e1eef2"
   },
   "tags": {
     "0.7.0-canary": {
-      "content": "sha256:90161dee4a3451f92cc6798a44ba95a6f88f5b21848f862608c6801ca6ba4608",
-      "observed": "2026-12-23T14:55:25Z",
+      "content": "sha256:6166c4ea20bde9702b5fb7dfa57c89d108c2640302de0bc65cea03dcbf4b1b21",
+      "observed": "2026-12-23T15:19:59Z",
       "ephemeral": true
     },
     "0.7.0-canary_20261218152107": {
@@ -55,6 +55,11 @@
     "0.7.0-canary_20261223143029": {
       "content": "sha256:90161dee4a3451f92cc6798a44ba95a6f88f5b21848f862608c6801ca6ba4608",
       "observed": "2026-12-23T14:55:25Z",
+      "ephemeral": true
+    },
+    "0.7.0-canary_20261223145609": {
+      "content": "sha256:6166c4ea20bde9702b5fb7dfa57c89d108c2640302de0bc65cea03dcbf4b1b21",
+      "observed": "2026-12-23T15:19:59Z",
       "ephemeral": true
     }
   }
