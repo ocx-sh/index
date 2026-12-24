@@ -28,8 +28,8 @@
   },
   "tags": {
     "0.7.0-canary": {
-      "content": "sha256:b9b4ce9d364d0a2278dd30639c8d72f98e6aaa8b9fa3b81d4589611119a09d7f",
-      "observed": "2026-12-24T08:56:46Z",
+      "content": "sha256:cb2e93829261e5fd9c9ee58b96a7c1b8f146a1b43afe0700f6a0149e47634572",
+      "observed": "2026-12-24T16:24:32Z",
       "ephemeral": true
     },
     "0.7.0-canary_20261218152107": {
@@ -80,6 +80,11 @@
     "0.7.0-canary_20261224083206": {
       "content": "sha256:b9b4ce9d364d0a2278dd30639c8d72f98e6aaa8b9fa3b81d4589611119a09d7f",
       "observed": "2026-12-24T08:56:46Z",
+      "ephemeral": true
+    },
+    "0.7.0-canary_20261224155959": {
+      "content": "sha256:cb2e93829261e5fd9c9ee58b96a7c1b8f146a1b43afe0700f6a0149e47634572",
+      "observed": "2026-12-24T16:24:32Z",
       "ephemeral": true
     }
   }
