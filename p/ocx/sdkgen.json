@@ -96,6 +96,11 @@
       "content": "sha256:c00c2f1f89c748aeb35f5001968d268d006ad58fdcce790360b66814e2face7a",
       "observed": "2026-12-25T10:52:19Z",
       "ephemeral": true
+    },
+    "0.7.0-canary_20261224000835": {
+      "content": "sha256:6bfcf5c19ca24c4cb20978652b66ab57f4e6a83786591caa15b8c4c3ea36b519",
+      "observed": "2026-12-25T11:42:56Z",
+      "ephemeral": true
     }
   }
 }
