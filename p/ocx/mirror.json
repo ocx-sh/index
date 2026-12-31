@@ -163,11 +163,6 @@
       "observed": "2026-12-05T09:53:11Z",
       "ephemeral": true
     },
-    "0.6.5-canary_20261204221704": {
-      "content": "sha256:6448c04f89013023b8d0081489e690c2954e0dde40a985e40b916e5b5f8c4ed9",
-      "observed": "2026-12-04T22:36:37Z",
-      "ephemeral": true
-    },
     "0.6.5-canary_20261205084309": {
       "content": "sha256:8bc63518fe417f0a86d0ee82b0bcd88e8e3ea022734958d7a8febc7bb8db303f",
       "observed": "2026-12-05T09:02:15Z",
