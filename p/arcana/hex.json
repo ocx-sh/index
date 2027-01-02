@@ -11,7 +11,7 @@
   "deprecated_message": null,
   "created": "2026-12-08",
   "desc": {
-    "digest": "sha256:3919907ae691f2ec87be6e03da1111f6477ca95c48b025631267674346a74a06",
+    "digest": "sha256:ace677326f26582c20ef0d553a87ab0e7a7e3bbace273f14142dd4c4b4e55c7d",
     "title": "hex",
     "description": "hex: the arcana swarm CLI and gate daemon",
     "keywords": [
@@ -21,7 +21,7 @@
       "agents",
       "gate"
     ],
-    "readme": "sha256:146a84736ca715293274ee294f30ba8d7527e3569f2e49cd7bb3501c35fd79ca",
+    "readme": "sha256:2d8d750904c6f1dc32b652f8661cc15bc73d117a9efbbedd6529c8c3b998d79e",
     "logo": "sha256:1ec56aebbb94dc622a043ccfa085104925104b6f270ee19969efe15a7f04e218"
   },
   "publishers": [
@@ -40,16 +40,16 @@
       "observed": "2026-12-08T17:06:53Z"
     },
     "0.7": {
-      "content": "sha256:67f96686e46b891eb6fb92ab14ec14857582750cb8fa7ed8872033182285a027",
-      "observed": "2026-12-23T17:13:32Z"
+      "content": "sha256:5964f5f83c3d2420bb2edc3de6111a943675f6f6eedf5ba97a1543673e88b471",
+      "observed": "2027-01-02T13:10:02Z"
     },
     "0": {
-      "content": "sha256:67f96686e46b891eb6fb92ab14ec14857582750cb8fa7ed8872033182285a027",
-      "observed": "2026-12-23T17:13:32Z"
+      "content": "sha256:5964f5f83c3d2420bb2edc3de6111a943675f6f6eedf5ba97a1543673e88b471",
+      "observed": "2027-01-02T13:10:02Z"
     },
     "latest": {
-      "content": "sha256:67f96686e46b891eb6fb92ab14ec14857582750cb8fa7ed8872033182285a027",
-      "observed": "2026-12-23T17:13:32Z"
+      "content": "sha256:5964f5f83c3d2420bb2edc3de6111a943675f6f6eedf5ba97a1543673e88b471",
+      "observed": "2027-01-02T13:10:02Z"
     },
     "0.7.1_20261209090906": {
       "content": "sha256:8da4cc98f02ff7ba31d5675bd986cd937d6bba182a617cb584b08cb0b862bb40",
@@ -74,6 +74,14 @@
     "0.7.3": {
       "content": "sha256:67f96686e46b891eb6fb92ab14ec14857582750cb8fa7ed8872033182285a027",
       "observed": "2026-12-23T17:13:32Z"
+    },
+    "0.7.4_20270102130803": {
+      "content": "sha256:5964f5f83c3d2420bb2edc3de6111a943675f6f6eedf5ba97a1543673e88b471",
+      "observed": "2027-01-02T13:10:02Z"
+    },
+    "0.7.4": {
+      "content": "sha256:5964f5f83c3d2420bb2edc3de6111a943675f6f6eedf5ba97a1543673e88b471",
+      "observed": "2027-01-02T13:10:02Z"
     }
   }
 }
